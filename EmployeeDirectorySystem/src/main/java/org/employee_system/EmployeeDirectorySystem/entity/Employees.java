@@ -4,7 +4,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
 @Entity
-public class Emoloyees {
+public class Employees {
 	@Id
 	private int id;
 	private String name;
